@@ -1,0 +1,23 @@
+# Secrets / environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Runtime artifacts (flow 06 writes its checkpoint DB here)
+checkpoints.sqlite
+*.db
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
